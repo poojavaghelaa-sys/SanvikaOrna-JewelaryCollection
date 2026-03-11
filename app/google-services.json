@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "726621989557",
+    "project_id": "sanvikaorna-jewelarycollection",
+    "storage_bucket": "sanvikaorna-jewelarycollection.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726621989557:android:a4bf9ce812b4732c466cfc",
+        "android_client_info": {
+          "package_name": "com.example.sanvikaorna_jewlarycollection"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpG8gwbdoQASO0vCS-NlB9RYxKfae7iXc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
